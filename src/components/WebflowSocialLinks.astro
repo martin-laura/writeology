@@ -1,0 +1,18 @@
+---
+interface Props { footer?: boolean }
+const { footer = false } = Astro.props;
+const links = [
+  { label: 'Facebook', url: 'https://www.facebook.com/profile.php?id=61571977725606', icon: '' },
+  { label: 'X (Twitter)', url: 'https://x.com/lydiasottile', icon: '' },
+  { label: 'Instagram', url: 'https://www.instagram.com/lydiasottile_/', icon: '' },
+  // { label: 'LinkedIn', url: 'https://www.linkedin.com/', icon: '' },
+  ...(footer ? [{ label: 'YouTube', url: 'https://www.youtube.com/', icon: '' }] : []),
+];
+---
+<div class:list={['w-layout-grid', 'social-media-grid-top', footer ? 'center' : 'header']}>
+  {links.map(({ label, url, icon }) => (
+    <a href={url} class="social-icon-square no-bg w-inline-block" aria-label={label}>
+      <span class="social-icon-font" aria-hidden="true">{icon}</span>
+    </a>
+  ))}
+</div>

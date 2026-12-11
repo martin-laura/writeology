@@ -1,0 +1,23 @@
+---
+import { getCategories, localePath } from '../catalog';
+interface Props { lang?: 'en' | 'ro' }
+const { lang = 'en' } = Astro.props;
+const romanian = lang === 'ro';
+const categories = getCategories(lang);
+const searchLabel = romanian ? 'Caută articole' : 'Search articles';
+---
+<aside class="sidebar">
+  <a href={romanian ? '/ro/' : '/'} class="logo-sidebar w-inline-block">
+    <img src="/webflow/images/logo-writeology-x-webflow-template.svg" alt={romanian ? 'Realitate alternativă' : 'Alternative Reality'} />
+  </a>
+  <p class="mg-bottom-24px">{romanian ? 'Go ahead. Dar ai grijă: satira e peste tot.' : 'Go ahead, search. But be warned—satire lurks everywhere.'}</p>
+  <form action={localePath(lang, '/search/')} class="w-form" role="search">
+    <input class="input search w-input" maxlength="256" name="query" placeholder={searchLabel} type="search" aria-label={searchLabel} required />
+  </form>
+  <div class="divider _56px"></div>
+  <div class="categories-wrapper-sidebar">
+    {Object.entries(categories).map(([slug, category]) => (
+      <a href={localePath(lang, `/blog-post-categories/${slug}/`)} class="badge-primary small light category">{category.name}</a>
+    ))}
+  </div>
+</aside>

@@ -1,0 +1,20 @@
+---
+import Site from '../layouts/Site.astro';
+import { getCategories, localePath, type Language } from '../catalog';
+interface Props { lang?: Language }
+const { lang = 'en' } = Astro.props;
+const title = lang === 'ro' ? 'Categorii' : 'Categories';
+const categories = getCategories(lang);
+---
+<Site lang={lang} title={title}>
+  <section class="section main-posts">
+    <div class="container-default w-container">
+      <h1>{title}</h1>
+      <ul>
+        {Object.entries(categories).map(([slug, category]) => (
+          <li><a href={localePath(lang, `/blog-post-categories/${slug}/`)}>{category.name}</a></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</Site>

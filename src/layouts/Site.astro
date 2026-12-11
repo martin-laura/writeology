@@ -1,0 +1,97 @@
+---
+import '../styles/site.css';
+import WebflowSocialLinks from '../components/WebflowSocialLinks.astro';
+import WebflowCommerce from '../components/WebflowCommerce.astro';
+import WebflowNewsletter from '../components/WebflowNewsletter.astro';
+import { getCategories, localePath, otherLanguage, type Language } from '../catalog';
+
+interface Props {
+  title?: string;
+  description?: string;
+  lang?: Language;
+  alternate?: string;
+}
+const { title, description = 'An independent satire blog.', lang = 'en', alternate } = Astro.props;
+const romanian = lang === 'ro';
+const siteTitle = romanian ? 'Realitate alternativă' : 'Alternative Reality';
+const home = localePath(lang, '/');
+const categories = getCategories(lang);
+const basePath = romanian ? Astro.url.pathname.replace(/^\/ro(?=\/)/, '') : Astro.url.pathname;
+const languageTarget = alternate ?? localePath(otherLanguage(lang), basePath);
+const aboutPath = romanian ? '/ro/despre-mine/' : '/about-me/';
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <title>{title ? title + ' | ' + siteTitle : siteTitle}</title>
+    <link rel="stylesheet" href="/webflow/css/normalize.css" />
+    <link rel="stylesheet" href="/webflow/css/webflow.css" />
+    <link rel="stylesheet" href="/webflow/css/lauras-alternative-reality.webflow.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" />
+  </head>
+  <body>
+    <div class="page-wrapper">
+      <a class="skip" href="#main">{romanian ? 'Sari la conținut' : 'Skip to content'}</a>
+      <header class="header-wrapper">
+        <div class="container-default w-container">
+          <div class="header-top-wrapper local-header-top">
+            <div class="header-middle social-media"><WebflowSocialLinks /></div>
+            <a href={home} class="header-logo-link w-nav-brand">
+              <img src="/webflow/images/logo-writeology-x-webflow-template.svg" alt={siteTitle} class="header-logo" />
+            </a>
+            <div class="header-right-side search">
+              <WebflowCommerce />
+              <a href={localePath(lang, '/search/')} class="btn-circle-primary no-bg search w-inline-block" aria-label={romanian ? 'Caută' : 'Search'}>
+                <span class="line-rounded-icon" aria-hidden="true"></span>
+              </a>
+            </div>
+          </div>
+          <nav class="local-nav" aria-label={romanian ? 'Navigare principală' : 'Main navigation'}>
+            <a href={home}>{romanian ? 'Acasă' : 'Home'}</a>
+            <details>
+              <summary>{romanian ? 'Pagini' : 'Pages'}</summary>
+              <ul>
+                <li><a href={home + '#latest'}>{romanian ? 'Articole' : 'Articles'}</a></li>
+                <li><a href={aboutPath}>{romanian ? 'Despre mine' : 'About Me'}</a></li>
+              </ul>
+            </details>
+            <details>
+              <summary>{romanian ? 'Categorii' : 'Categories'}</summary>
+              <ul>
+                {Object.entries(categories).map(([slug, category]) => (
+                  <li><a href={localePath(lang, `/blog-post-categories/${slug}/`)}>{category.name}</a></li>
+                ))}
+              </ul>
+            </details>
+            <!-- Contact and subscription routes are retained in the Webflow export until their services are connected.
+            <a href="/contact/">Contact</a>
+            <a href="/subscribe/">Subscribe</a>
+            -->
+            <span aria-label={romanian ? 'Limba paginii' : 'Page language'}>
+                {romanian ? (
+                  <><a href={languageTarget} lang="en" hreflang="en" aria-label="English">EN</a> / <strong>RO</strong></>
+                ) : (
+                  <><strong>EN</strong> / <a href={languageTarget} lang="ro" hreflang="ro" aria-label="Română">RO</a></>
+                )}
+              </span>
+          </nav>
+        </div>
+      </header>
+      <main id="main"><slot /></main>
+      <footer class="footer-wrapper">
+        <div class="container-default w-container">
+          <WebflowNewsletter />
+          <div class="footer-top pd-72px">
+            <div class="inner-container _574px center"><WebflowSocialLinks footer /></div>
+          </div>
+          <div class="footer-bottom">
+            <p class="mg-bottom-0">Alternative Reality · Written by <a href={aboutPath}>Lady Sottile</a></p>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

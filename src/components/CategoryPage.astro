@@ -1,0 +1,26 @@
+---
+import Site from '../layouts/Site.astro';
+import PostCard from './PostCard.astro';
+import Sidebar from './Sidebar.astro';
+import { type getCategories, type Language, type Post } from '../catalog';
+
+
+interface Props { lang?: Language; category: ReturnType<typeof getCategories>[keyof ReturnType<typeof getCategories>]; posts: Post[] }
+const { category, posts, lang = 'en' } = Astro.props;
+---
+<Site lang={lang} title={category.name} description={category.description}>
+  <section class="section main-posts">
+    <div class="container-default w-container">
+      <div class="w-layout-grid grid-2-columns sidebar-content">
+        <div>
+          <h1>{category.name}</h1>
+          <p>{category.description}</p>
+          {posts.length ? (
+            <div class="grid-1-column gap-row-48px">{posts.map((post) => <PostCard post={post} lang={lang} />)}</div>
+          ) : <p>{lang === 'ro' ? 'Încă nu există articole în această categorie.' : 'No articles in this category yet.'}</p>}
+        </div>
+        <Sidebar lang={lang} />
+      </div>
+    </div>
+  </section>
+</Site>

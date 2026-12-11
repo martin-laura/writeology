@@ -1,0 +1,18 @@
+{
+  "experiments": {
+    "name": "Experiments",
+    "description": "Notes on what happens when curiosity gets the better of me."
+  },
+  "great-nothing": {
+    "name": "The Great Nothing",
+    "description": "A deep dive into the vast, meaningless ocean of modern trends, viral obsessions, and things that somehow matter… until they don’t."
+  },
+  "hypocrisy-guide": {
+    "name": "The Hypocrisy Guide",
+    "description": "Helping you navigate the wonderful world of double standards, where rules apply selectively, and people contradict themselves with Olympic-level confidence."
+  },
+  "war-on-logic": {
+    "name": "The War on Logic",
+    "description": "Because critical thinking is under attack, and we’re here to defend it—with sarcasm and a large dose of common sense."
+  }
+}

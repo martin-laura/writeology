@@ -1,0 +1,12 @@
+---
+import Page from '../../components/CategoryPage.astro';
+import { getCategories, listPosts } from '../../catalog';
+export async function getStaticPaths() {
+  const posts = await listPosts('en');
+  return Object.entries(getCategories('en')).map(([slug, category]) => ({
+    params: { category: slug },
+    props: { category, posts: posts.filter((post) => post.data.category === slug) },
+  }));
+}
+---
+<Page lang="en" category={Astro.props.category} posts={Astro.props.posts} />

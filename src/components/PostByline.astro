@@ -1,0 +1,26 @@
+---
+import { formatDate, type Language } from '../catalog';
+
+interface Props {
+  author: string;
+  published: Date;
+  lang: Language;
+  light?: boolean;
+}
+const { author, published, lang, light = false } = Astro.props;
+const isSottile = author === 'Lady Sottile' || author === 'L. Sottile';
+---
+<div class:list={['blog-card-details-container', 'text-100', 'bold', light ? 'color-neutral-100' : 'color-neutral-800']}>
+  <span class="author-container">
+    {isSottile && (
+      <span class="avatar-circle _01 blog-card-bg-author-image">
+        <img src="/cms/lady-sottile.webp" alt="" width="32" height="32" />
+      </span>
+    )}
+    {author}
+  </span>
+  <span class="blog-card-bg-date-container">
+    <span class="line-rounded-icon clock-icon" aria-hidden="true"></span>
+    <time datetime={published.toISOString()}>{formatDate(published, lang)}</time>
+  </span>
+</div>

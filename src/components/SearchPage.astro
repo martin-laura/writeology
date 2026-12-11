@@ -1,0 +1,48 @@
+---
+import Site from '../layouts/Site.astro';
+import PostCard from './PostCard.astro';
+import { getCategories, listPosts, type Language } from '../catalog';
+interface Props { lang?: Language }
+const { lang = 'en' } = Astro.props;
+const posts = await listPosts(lang);
+const categories = getCategories(lang);
+const search = lang === 'ro' ? 'Caută' : 'Search';
+const label = lang === 'ro' ? 'Caută articole' : 'Search articles';
+---
+<Site lang={lang} title={search}>
+  <section class="section main-posts">
+    <div class="container-default w-container">
+      <h1>{label}</h1>
+      <form class="local-search w-form" role="search">
+        <input class="input search w-input" type="search" name="query" aria-label={label} placeholder={label} maxlength="256" />
+        <button class="btn-primary w-button" type="submit">{search}</button>
+      </form>
+      <p id="search-summary" aria-live="polite"></p>
+      <div class="grid-1-column gap-row-48px">
+        {posts.map((post) => (
+          <div data-search={`${post.data.title} ${post.data.description ?? ''} ${post.data.author} ${categories[post.data.category].name}`}>
+            <PostCard post={post} lang={lang} />
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</Site>
+<script>
+  const query = new URLSearchParams(location.search).get('query')?.trim() ?? '';
+  const input = document.querySelector<HTMLInputElement>('.local-search input');
+  const summary = document.querySelector('#search-summary');
+  if (input) input.value = query;
+  const terms = query.toLowerCase().split(/\s+/).filter(Boolean);
+  let count = 0;
+  for (const result of document.querySelectorAll<HTMLElement>('[data-search]')) {
+    const text = result.dataset.search?.toLowerCase() ?? '';
+    result.hidden = !terms.every((term) => text.includes(term));
+    if (!result.hidden) count++;
+  }
+  if (summary && query) {
+    summary.textContent = document.documentElement.lang === 'ro'
+      ? `${count} ${count === 1 ? 'rezultat' : count >= 20 ? 'de rezultate' : 'rezultate'} pentru „${query}”`
+      : `${count} ${count === 1 ? 'result' : 'results'} for “${query}”`;
+  }
+</script>

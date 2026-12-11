@@ -1,0 +1,8 @@
+---
+import Page from '../../components/ArticlePage.astro';
+import { listPosts } from '../../catalog';
+export async function getStaticPaths() {
+  return (await listPosts('en')).map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+---
+<Page lang="en" post={Astro.props.post} />

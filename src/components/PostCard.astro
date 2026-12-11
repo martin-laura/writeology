@@ -1,0 +1,27 @@
+---
+import PostByline from './PostByline.astro';
+import { getCategories, localePath, type Language, type Post } from '../catalog';
+
+interface Props {
+  post: Post;
+  lang?: Language;
+}
+const { post, lang = 'en' } = Astro.props;
+const categories = getCategories(lang);
+const { title, description, author, published, category, thumbnail } = post.data;
+---
+<article>
+  <a class="blog-card-featured-wrapper w-inline-block" href={localePath(lang, `/blog/${post.id}/`)}>
+    <div class="w-layout-grid grid-2-columns blog-card-primary">
+      <div class="blog-card-image-wrapper featured-v1">
+        <img src={thumbnail} alt="" class="blog-card-image featured-v1" loading="lazy" />
+      </div>
+      <div class="blog-card-content-default">
+        <div class="text-200 bold text-uppercase mg-bottom-16px">{categories[category].name}</div>
+        <h3>{title}</h3>
+        <p class="mg-bottom-24px">{description}</p>
+        <PostByline author={author} published={published} lang={lang} />
+      </div>
+    </div>
+  </a>
+</article>

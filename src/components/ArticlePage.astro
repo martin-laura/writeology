@@ -1,0 +1,42 @@
+---
+import PostByline from './PostByline.astro';
+import { render } from 'astro:content';
+import Site from '../layouts/Site.astro';
+import Sidebar from './Sidebar.astro';
+import { getCategories, localePath, type Language, type Post } from '../catalog';
+
+
+interface Props { lang?: Language; post: Post }
+const { post, lang = 'en' } = Astro.props;
+const { Content } = await render(post.entry);
+const categories = getCategories(lang);
+const { title, description, author, published, category, image } = post.data;
+---
+<Site lang={lang} title={title} description={description}>
+  <article>
+    <header class="section blog-post-hero local-post-hero">
+      <img class="local-cover" src={image} alt="" fetchpriority="high" />
+      <div class="bg-overlay-gradient blog-post"></div>
+      <div class="container-default blog-post w-container">
+        <div class="inner-container _740px">
+          <div class="blog-card-bg-badge-wrapper">
+            <a href={localePath(lang, `/blog-post-categories/${category}/`)} class="badge-primary bold white link">{categories[category].name}</a>
+          </div>
+          <h1 class="display-1 color-neutral-100 mg-bottom-32px">{title}</h1>
+          <PostByline author={author} published={published} lang={lang} light />
+        </div>
+      </div>
+    </header>
+    <div class="section main-posts post">
+      <div class="container-default w-container">
+        <div class="w-layout-grid grid-2-columns sidebar-content left">
+          <Sidebar lang={lang} />
+          <div class="rich-text w-richtext">
+            <Content />
+            <p><a href={localePath(lang, '/#latest')}>{lang === 'ro' ? '← Toate articolele' : '← All articles'}</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+</Site>

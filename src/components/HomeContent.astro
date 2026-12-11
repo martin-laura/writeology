@@ -1,0 +1,57 @@
+---
+import PostByline from './PostByline.astro';
+import WebflowPremium from './WebflowPremium.astro';
+import PostCard from './PostCard.astro';
+import Sidebar from './Sidebar.astro';
+import { getCategories, listPosts, localePath } from '../catalog';
+
+interface Props { lang?: 'en' | 'ro' }
+const { lang = 'en' } = Astro.props;
+const romanian = lang === 'ro';
+
+const categories = getCategories(lang);
+const posts = await listPosts(lang);
+const featured = posts.filter((post) => post.data.featured).reverse();
+const [hero, ...highlights] = featured;
+---
+  {hero && (
+    <section class="section hero-home" aria-label={romanian ? 'Articole recomandate' : 'Featured articles'}>
+      <div class="container-default w-container">
+        <div class="w-layout-grid grid-2-columns hero-top">
+          <a href={localePath(lang, `/blog/${hero.id}/`)} class="blog-card-bg w-inline-block">
+            <div class="blog-card-bg-container">
+              <div class="blog-card-bg-badge-wrapper">
+                <span class="badge-primary small white">{categories[hero.data.category].name}</span>
+              </div>
+              <h1 class="display-4 blog-bg-title">{hero.data.title}</h1>
+              <PostByline author={hero.data.author} published={hero.data.published} lang={lang} light />
+            </div>
+            <div class="bg-overlay-gradient blog-card-bg-overlay"></div>
+            <img src={hero.data.image} alt="" class="blog-card-bg-image" fetchpriority="high" />
+          </a>
+          <div>
+            {highlights.map((post) => (
+              <div class="blog-card-heading-wrapper">
+                <a href={localePath(lang, `/blog/${post.id}/`)} class="blog-card-heading w-inline-block">
+                  <div class="text-200 bold text-uppercase color-neutral-600">{categories[post.data.category].name}</div>
+                  <h2 class="heading-h3-size mg-top-12px mg-bottom-0">{post.data.title}</h2>
+                </a>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  )}
+  <section id="latest" class="section main-posts" aria-labelledby="latest-heading">
+    <div class="container-default w-container">
+      <div class="w-layout-grid grid-2-columns sidebar-content">
+        <div>
+          <h2 id="latest-heading" class="heading-h3-size mg-bottom-32px">{romanian ? 'Cele mai recente articole' : 'Latest articles'}</h2>
+          <div class="grid-1-column gap-row-48px">{posts.filter((post) => post.id !== hero?.id).map((post) => <PostCard post={post} lang={lang} />)}</div>
+        </div>
+        <Sidebar lang={lang} />
+      </div>
+    </div>
+  </section>
+  <WebflowPremium />
