@@ -11,8 +11,8 @@ const romanian = lang === 'ro';
 
 const categories = getCategories(lang);
 const posts = await listPosts(lang);
-const featured = posts.filter((post) => post.data.featured).reverse();
-const [hero, ...highlights] = featured;
+const [hero, ...olderPosts] = posts;
+const highlights = olderPosts.filter((post) => post.data.featured);
 ---
   {hero && (
     <section class="section hero-home" aria-label={romanian ? 'Articole recomandate' : 'Featured articles'}>
