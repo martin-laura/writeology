@@ -1,5 +1,6 @@
 ---
 import '../styles/site.css';
+import { siteOrigin } from '../site-url';
 import WebflowSocialLinks from '../components/WebflowSocialLinks.astro';
 import WebflowCommerce from '../components/WebflowCommerce.astro';
 import WebflowNewsletter from '../components/WebflowNewsletter.astro';
@@ -18,6 +19,10 @@ const home = localePath(lang, '/');
 const categories = getCategories(lang);
 const basePath = romanian ? Astro.url.pathname.replace(/^\/ro(?=\/)/, '') : Astro.url.pathname;
 const languageTarget = alternate ?? localePath(otherLanguage(lang), basePath);
+const indexable = !/^\/(?:search|404)(?:\.html|\/)?$/.test(basePath);
+const canonicalPath = Astro.url.pathname.replace(/\/?$/, '/');
+const canonicalUrl = new URL(canonicalPath, siteOrigin);
+const alternateUrl = new URL(languageTarget.replace(/\/?$/, '/'), siteOrigin);
 const aboutPath = romanian ? '/ro/despre-mine/' : '/about-me/';
 ---
 <!doctype html>
@@ -26,6 +31,13 @@ const aboutPath = romanian ? '/ro/despre-mine/' : '/about-me/';
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
+    {indexable ? (
+      <>
+        <link rel="canonical" href={canonicalUrl.href} />
+        <link rel="alternate" hreflang="en" href={(romanian ? alternateUrl : canonicalUrl).href} />
+        <link rel="alternate" hreflang="ro" href={(romanian ? canonicalUrl : alternateUrl).href} />
+      </>
+    ) : <meta name="robots" content="noindex" />}
     <title>{title ? title + ' | ' + siteTitle : siteTitle}</title>
     <link rel="stylesheet" href="/webflow/css/normalize.css" />
     <link rel="stylesheet" href="/webflow/css/webflow.css" />
