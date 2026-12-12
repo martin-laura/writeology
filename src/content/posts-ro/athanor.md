@@ -15,7 +15,7 @@ Ce naiba e un athanor? Alo? De unde e cuvântul ăsta, că nu-l găsesc în DEX?
 
 Mi-am amintit că am în bibliotecă o carte de versuri de Emil Brumaru, cu autograf. Din fericire, îmi organizasem cărțile după tematică, așa că n-am răscolit prea mult până să dau de volum. Într-una dintre *Tamarete*, am dat și peste niște termodinamică. „Piersica-nchisă-n flăcări de rouă și piper”. Parcă sună altfel. Și Brumaru găsește căldură acolo unde te-ai aștepta ca să-mi spună ce-l atrage și parcă nu sună deloc a machism.
 
-![O piersică înconjurată de flăcări de rouă și boabe de piper.](/cms/brumaru-piersica.png)
+![O piersică înconjurată de flăcări de rouă și boabe de piper.](/cms/peach.png)
 
 Dacă ai ajuns până aici, îți propun un mic experiment, indiferent de gen.
 

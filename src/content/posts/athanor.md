@@ -20,7 +20,7 @@ What the hell is an athanor? Hello? Where did that word come from? I couldn’t 
 
 I remembered that I had a signed volume of Emil Brumaru’s poetry on my shelves. Luckily, I’d sorted my books by subject, so it didn’t take much rummaging to find it. In one of his *Tamarete* poems, I came across a little thermodynamics of his own. ‘A peach enclosed in flames of dew and pepper.’ That sounds different somehow. Brumaru, too, finds heat exactly where you’d expect it. He manages to tell me what draws him there without sounding like a macho bore.
 
-![A peach surrounded by curls of dew and peppercorns.](/cms/brumaru-piersica.png)
+![A peach surrounded by curls of dew and peppercorns.](/cms/peach.png)
 
 If you’ve made it this far, here’s a little experiment anyone can try.
 
