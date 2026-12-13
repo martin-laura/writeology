@@ -1,6 +1,8 @@
 ---
 title: "\"Of Course I’m Right\" – Or How the Patriarchy Keeps Handing Itself Awards for Existing"
 description: "A satirical exploration of how 'Of course I’m right' isn’t just a phrase—it’s a historical pattern."
+seoTitle: "‘Of Course I’m Right’ – A Satire on Patriarchy"
+seoDescription: "Who needs an argument when you’re already right? A satirical history of the patriarchy and the awards it keeps giving itself just for existing."
 published: "2026-11-28"
 author: "L. Sottile"
 category: "hypocrisy-guide"

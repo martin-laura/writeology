@@ -1,6 +1,10 @@
 ---
 title: "How I Started with Eliade and Found Bosch in Ultron’s Tower"
 description: "Two forgotten books, an hour and a half with The Garden of Earthly Delights and an unexpected encounter with Bosch in VisionQuest."
+seoTitle: "From Mircea Eliade to Bosch in VisionQuest"
+seoDescription: "How did I spot Hieronymus Bosch’s The Garden of Earthly Delights in Ultron’s tower in VisionQuest? It started with a forgotten book by Mircea Eliade."
+related:
+  - athanor
 published: "2026-12-12"
 author: "L. Sottile"
 category: "experiments"

@@ -1,4 +1,5 @@
 ---
+import { siteOrigin } from '../site-url';
 import PostByline from './PostByline.astro';
 import { render } from 'astro:content';
 import Site from '../layouts/Site.astro';
@@ -11,8 +12,30 @@ const { post, lang = 'en' } = Astro.props;
 const { Content } = await render(post.entry);
 const categories = getCategories(lang);
 const { title, description, author, published, category, image } = post.data;
+const articleUrl = new URL(localePath(lang, '/blog/' + post.id + '/'), siteOrigin).href;
+const imageUrl = new URL(image, siteOrigin).href;
+const { seoTitle, seoDescription } = post.entry.data;
 ---
-<Site lang={lang} title={title} description={description}>
+<Site lang={lang} title={seoTitle ?? title} description={seoDescription ?? description}>
+  <Fragment slot="head">
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content={seoTitle ?? title} />
+    <meta property="og:description" content={seoDescription ?? description} />
+    <meta property="og:image" content={imageUrl} />
+    <meta property="og:url" content={articleUrl} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'BlogPosting',
+      headline: title,
+      description: seoDescription ?? description,
+      image: imageUrl,
+      author: { '@type': 'Person', name: author },
+      datePublished: published.toISOString().slice(0, 10),
+      inLanguage: lang,
+      mainEntityOfPage: articleUrl,
+    }).replace(/</g, '\\u003c')} />
+  </Fragment>
   <article>
     <header class="section blog-post-hero local-post-hero">
       <img class="local-cover" src={image} alt="" fetchpriority="high" />
@@ -33,6 +56,16 @@ const { title, description, author, published, category, image } = post.data;
           <Sidebar lang={lang} />
           <div class="rich-text w-richtext">
             <Content />
+            {post.related.length > 0 && (
+              <aside>
+                <h2>{lang === 'ro' ? 'Dacă tot suntem aici…' : 'While we’re here…'}</h2>
+                <ul>
+                  {post.related.map(({ id, title }) => (
+                    <li><a href={localePath(lang, '/blog/' + id + '/')}>{title}</a></li>
+                  ))}
+                </ul>
+              </aside>
+            )}
             <p><a href={localePath(lang, '/#latest')}>{lang === 'ro' ? '← Toate articolele' : '← All articles'}</a></p>
           </div>
         </div>

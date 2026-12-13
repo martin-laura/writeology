@@ -38,7 +38,7 @@ export async function listPosts(lang: Language = 'en') {
   const posts = await getCollection('posts');
   posts.sort((a, b) => b.data.published.getTime() - a.data.published.getTime());
 
-  return Promise.all(posts.map(async (post) => {
+  const localized = await Promise.all(posts.map(async (post) => {
     const translation = lang === 'ro' ? await getEntry('postsRo', post.id) : undefined;
     if (lang === 'ro' && !translation) {
       throw new Error('Missing Romanian translation for ' + post.id);
@@ -49,6 +49,20 @@ export async function listPosts(lang: Language = 'en') {
       entry: translation ?? post,
     };
   }));
+
+  const byId = new Map(localized.map(post => [post.id, post]));
+  return localized.map(post => {
+    const ids = new Set(post.data.related);
+    for (const other of localized) {
+      if (other.data.related.includes(post.id)) ids.add(other.id);
+    }
+    const related = Array.from(ids, id => {
+      const match = byId.get(id);
+      if (!match) throw new Error('Unknown related post ' + id + ' in ' + post.id);
+      return { id, title: match.data.title };
+    });
+    return { ...post, related };
+  });
 }
 
 export type Post = Awaited<ReturnType<typeof listPosts>>[number];

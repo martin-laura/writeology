@@ -1,6 +1,8 @@
 ---
 title: "Bonus: O experiență antropologică în gastronomie"
 description: "Am adus vorba despre reacția Maillard la o cină și n-a trecut niciun minut până să ajungem de la friptura mea la Goya."
+seoTitle: "Reacția Maillard și o porție de mansplaining"
+seoDescription: "Am pomenit reacția Maillard la cină. Până să mai iau o îmbucătură, cineva îmi explica ce tocmai spusesem. Cum am ajuns de la friptură la Goya?"
 ---
 
 Și iată-mă la o cină la care, de fapt, nu mai voiam să particip. Mă răzgândisem cam târziu, așa că voiam s-o închei cât mai repede, dar friptura arăta prea bine ca s-o mănânc în grabă. În timp ce-i studiam crusta, am adus vorba despre reacția Maillard, deși bănuiam că n-aveam în față un gurmand pasionat de chimia din farfurie.

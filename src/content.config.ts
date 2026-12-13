@@ -3,9 +3,16 @@ import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import categories from './categories.json';
 
+const seoFields = {
+  seoTitle: z.string().trim().min(1).optional(),
+  seoDescription: z.string().trim().min(1).optional(),
+};
+
 const posts = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/posts' }),
   schema: z.object({
+    ...seoFields,
+    related: z.array(z.string()).default([]),
     title: z.string(),
     description: z.string().optional(),
     published: z.coerce.date(),
@@ -19,7 +26,7 @@ const posts = defineCollection({
 
 const postsRo = defineCollection({
   loader: glob({ pattern: '*.md', base: './src/content/posts-ro' }),
-  schema: z.object({ title: z.string(), description: z.string() }),
+  schema: z.object({ ...seoFields, title: z.string(), description: z.string() }),
 });
 
 export const collections = { posts, postsRo };

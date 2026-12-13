@@ -1,6 +1,11 @@
 ---
 title: "Bonus: An Anthropological Experience in Gastronomy"
 description: "I brought up the Maillard reaction over dinner, and in under a minute we’d gone from my steak to Goya."
+seoTitle: "The Maillard Reaction with a Side of Mansplaining"
+seoDescription: "I mentioned the Maillard reaction over dinner. Before I could take another bite, someone explained it back to me. So how did we get from steak to Goya?"
+related:
+  - eliade-bosch-ultron
+  - of-course-im-right-t618v
 published: "2026-11-26"
 author: "L. Sottile"
 category: "hypocrisy-guide"

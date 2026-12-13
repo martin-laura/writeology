@@ -1,6 +1,11 @@
 ---
 title: "An Athanor Before Coffee"
 description: "Morning scrolling, an alchemist’s furnace and a small experiment in speaking for everyone."
+seoTitle: "An Athanor Before Coffee – Women and Philosophy"
+seoDescription: "What do men look for in women? A satirical take on female intelligence, philosophy, misogyny and the mysterious athanor. All before coffee."
+related:
+  - internalised-misogyny
+  - of-course-im-right-t618v
 published: "2026-12-12"
 author: "L. Sottile"
 category: "hypocrisy-guide"

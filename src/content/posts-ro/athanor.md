@@ -1,5 +1,7 @@
 ---
 title: "Un athanor înainte de cafea"
+seoTitle: "Un athanor înainte de cafea – Despre femei și filosofie"
+seoDescription: "Ce caută bărbații la femei? O satiră despre inteligența feminină, filosofie, misoginie și misteriosul „athanor labios”. Toate înainte de cafea."
 description: "O cafea, un cuptor alchimist și un mic experiment despre ce se întâmplă când vorbești în numele tuturor."
 ---
 

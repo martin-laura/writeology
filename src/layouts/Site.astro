@@ -38,6 +38,7 @@ const aboutPath = romanian ? '/ro/despre-mine/' : '/about-me/';
         <link rel="alternate" hreflang="ro" href={(romanian ? canonicalUrl : alternateUrl).href} />
       </>
     ) : <meta name="robots" content="noindex" />}
+    <slot name="head" />
     <title>{title ? title + ' | ' + siteTitle : siteTitle}</title>
     <link rel="stylesheet" href="/webflow/css/normalize.css" />
     <link rel="stylesheet" href="/webflow/css/webflow.css" />

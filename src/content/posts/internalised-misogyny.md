@@ -1,6 +1,8 @@
 ---
 title: "Internalised Misogyny – Or How Women End Up Becoming the Patriarchy’s Ambassadors by Default"
 description: "From ‘I’m not like other women’ to excusing toxic behaviour, internalised misogyny is alive and well. Let’s talk about it—ironically, of course."
+seoTitle: "Internalised Misogyny – ‘I’m Not Like Other Women’"
+seoDescription: "What’s behind the line ‘I’m not like other women’? A satirical look at how women end up defending the very stereotypes that hold them back."
 published: "2026-11-27"
 author: "L. Sottile"
 category: "hypocrisy-guide"

@@ -1,6 +1,8 @@
 ---
 title: "Poliamoria sau cum să faci calcule sentimentale fără să clipești"
 description: "Recent, într-un moment de profundă iluminare sociologică, am asistat la o revelație masculină absolut fascinantă. Un reprezentant al sexului tare a declarat, cu o nonșalanță uimitoare și cu siguranța unui laureat al Premiului Nobel, că are mai multe iubite."
+seoTitle: "Poliamoria și matematica sentimentală"
+seoDescription: "Un bărbat cu mai multe iubite își prezintă calculele sentimentale. Ce se întâmplă cu poliamoria când scoți onestitatea din ecuație?"
 ---
 
 Recent, într-un moment de profundă iluminare sociologică, am asistat la o revelație masculină absolut fascinantă. Un reprezentant al sexului tare a declarat, cu o nonșalanță uimitoare și cu siguranța unui laureat al Premiului Nobel, că are mai multe iubite.

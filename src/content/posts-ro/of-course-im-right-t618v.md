@@ -1,6 +1,8 @@
 ---
 title: "„Normal că am dreptate” sau cum își tot dă patriarhatul premii pentru simplul fapt că există"
 description: "O privire satirică asupra unei replici care ascunde un întreg tipar istoric: „Normal că am dreptate.”"
+seoTitle: "„Normal că am dreptate” – O satiră despre patriarhat"
+seoDescription: "Cine mai are nevoie de argumente când are deja dreptate? O scurtă istorie satirică a patriarhatului și a premiilor pe care și le acordă singur."
 ---
 
 Ieri am auzit un bărbat rostind, fără nicio urmă de ironie, următoarele cuvinte: **„Normal că am dreptate.”**

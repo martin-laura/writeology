@@ -1,6 +1,8 @@
 ---
 title: "Misoginia internalizată sau cum ajung femeile ambasadoarele din oficiu ale patriarhatului"
 description: "De la „Eu nu sunt ca celelalte femei” până la scuzele pentru comportamente toxice, misoginia internalizată e bine-mersi. Hai să vorbim despre ea. Cu ironie, firește."
+seoTitle: "Misoginia internalizată – „Eu nu sunt ca celelalte femei”"
+seoDescription: "Ce se ascunde în spatele replicii „Eu nu sunt ca celelalte femei”? O privire ironică asupra felului în care ajungem să apărăm prejudecățile care ne afectează."
 ---
 
 Într-o lume în care ideile feministe sunt mai accesibile ca oricând, e ușor ironic că printre cei mai vocali apărători ai ordinii existente se numără chiar femei. **Bun venit în lumea fascinantă a misoginiei internalizate.** Aici, patriarhatul nici nu trebuie să ridice un deget. Femeile au preluat deja inițiativa.

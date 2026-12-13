@@ -1,6 +1,8 @@
 ---
 title: "Cum am plecat de la Eliade și am dat de Bosch în turnul lui Ultron"
 description: "Două cărți uitate în bibliotecă, o oră și jumătate cu Grădina deliciilor și o întâlnire neașteptată cu Bosch în VisionQuest."
+seoTitle: "De la Mircea Eliade la Bosch în VisionQuest"
+seoDescription: "Ce caută „Grădina deliciilor” de Hieronymus Bosch în turnul lui Ultron din VisionQuest? Pentru mine, povestea începe cu o carte uitată de Mircea Eliade."
 ---
 
 Mai am un hobby. Îmi place să descopăr cărți noi în propria bibliotecă. Am mereu câte o carte uitată. Posibil s-o uit voluntar, ca s-o redescopăr. Într-o carte găsești ceva nou, chiar de ai citit-o de n ori. La fel și cu un om. Îl descoperi altfel de la o zi la alta.

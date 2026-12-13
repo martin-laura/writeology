@@ -1,6 +1,11 @@
 ---
 title: "Polyamory, or How to Do Emotional Maths Without Blinking"
 description: "Recently, in a moment of profound sociological enlightenment, I witnessed a truly fascinating revelation from a member of the stronger sex. With astonishing nonchalance and the confidence of a Nobel laureate, he announced that he had several girlfriends."
+seoTitle: "Polyamory and the Maths of Modern Relationships"
+seoDescription: "A man with several girlfriends walks me through his emotional arithmetic. What happens to polyamory when you take honesty out of the equation?"
+related:
+  - internalised-misogyny
+  - of-course-im-right-t618v
 published: "2026-11-29"
 author: "Lady Sottile"
 category: "war-on-logic"
