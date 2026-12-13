@@ -1,7 +1,7 @@
 ---
 title: "Multipotențialitatea și dreptul de a mă plictisi"
 description: "Ce-au în comun statistica, un concediu în Grecia și Leonardo da Vinci? Încerc să aflu cât de rentabil e timpul meu liber."
-audio: "/audio/multipotentiality-ro.mp3"
+audio: "/audio/multipotentiality-ro.mp3?v=lydia-1"
 seoTitle: "Multipotențialitatea și obsesia de a fi mereu productiv"
 seoDescription: "De ce trebuie să transformăm orice curiozitate într-o competență și orice hobby într-o sursă de venit? Despre multipotențialitate și dreptul de a ne plictisi."
 ---
