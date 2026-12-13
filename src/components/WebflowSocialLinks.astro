@@ -5,6 +5,7 @@ const links = [
   { label: 'Facebook', url: 'https://www.facebook.com/profile.php?id=61571977725606', icon: '' },
   { label: 'X (Twitter)', url: 'https://x.com/lydiasottile', icon: '' },
   { label: 'Instagram', url: 'https://www.instagram.com/lydiasottile_/', icon: '' },
+  { label: 'TikTok', url: 'https://www.tiktok.com/@lydiasottile', icon: null },
   // { label: 'LinkedIn', url: 'https://www.linkedin.com/', icon: '' },
   // ...(footer ? [{ label: 'YouTube', url: 'https://www.youtube.com/', icon: '' }] : []),
 ];
@@ -12,7 +13,13 @@ const links = [
 <div class:list={['w-layout-grid', 'social-media-grid-top', footer ? 'center' : 'header']}>
   {links.map(({ label, url, icon }) => (
     <a href={url} class="social-icon-square no-bg w-inline-block" aria-label={label}>
-      <span class="social-icon-font" aria-hidden="true">{icon}</span>
+      {icon ? (
+        <span class="social-icon-font" aria-hidden="true">{icon}</span>
+      ) : (
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M13 2h3.6a5.6 5.6 0 0 0 5.5 5.5v3.7a9.2 9.2 0 0 1-5.5-1.8v6.2a6.7 6.7 0 1 1-6.7-6.7q.6 0 1.1.1v3.8a3 3 0 1 0 2 2.8Z" />
+        </svg>
+      )}
     </a>
   ))}
 </div>
