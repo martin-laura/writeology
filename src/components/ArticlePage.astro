@@ -61,7 +61,6 @@ const { audio, seoTitle, seoDescription } = post.entry.data;
                 <audio controls preload="none" src={audio} aria-labelledby="audio-label">
                   <a href={audio}>{lang === 'ro' ? 'Descarcă înregistrarea' : 'Download audio'}</a>
                 </audio>
-                <small>{lang === 'ro' ? 'Narațiune generată cu AI' : 'AI narration'} · <a href="https://elevenlabs.io/">ElevenLabs</a></small>
               </div>
             )}
             <Content />
