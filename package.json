@@ -7,7 +7,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "check": "astro check"
+    "check": "astro check",
+    "narrate": "node --env-file=.env scripts/narrate.mjs"
   },
   "dependencies": {
     "astro": "^7.4.1",

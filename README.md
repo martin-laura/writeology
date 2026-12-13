@@ -14,3 +14,13 @@ Exportul Webflow și cele trei CSV-uri din rădăcina proiectului sunt sursele o
 
 Căutarea locală filtrează articolele publicate după titlu, rezumat, autor și categorie. Pentru newsletter, contact sau magazin este necesară o integrare separată.
 # writeology
+
+## Narațiuni ElevenLabs
+
+În fișierul local `.env`, completează `ELEVENLABS_API_KEY` (acces Text to Speech) și `ELEVENLABS_VOICE_ID`. Fișierul este exclus din Git.
+
+- Pentru un Reel, scrie textul în `scripts/narration/<slug>-<limbă>.txt`. Verifică-l cu `npm run narrate -- reel multipotentiality ro`.
+- Pentru un articol, rulează întâi `npm run build`, apoi verifică textul extras cu `npm run narrate -- article multipotentiality en`.
+- Adaugă `--generate` la sfârșitul comenzii de previzualizare pentru a trimite textul către ElevenLabs și a consuma credite. Exemplu pentru Facebook în engleză: `npm run narrate -- reel multipotentiality en --generate`.
+
+Fișierele MP3 sunt salvate în `narrations/`, în afara site-ului public. Scriptul refuză suprascrierea. Pentru publicarea unei narațiuni de articol, copiază fișierul verificat în `public/audio/` și setează câmpul `audio` din articolul în limba respectivă.
