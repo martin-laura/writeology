@@ -76,12 +76,12 @@ La antipod există situații în care oamenii, în disperarea de a se salva, aju
 
 Aș vrea să cred că suntem pe planeta A.
 
+## Un mic experiment
+
+După toată această poliloghie, pe ce planetă suntem? A sau B?
+
 Și mai am o nedumerire.
 
 Când vorbim despre natura umană și despre cât de egoiști, individualiști, oportuniști, agresivi și lipsiți de empatie sunt oamenii, la cine anume ne referim?
 
 Pentru că am observat că, în general, discuțiile despre defectele speciei umane se poartă la persoana a treia.
-
-## Un mic experiment
-
-După toată această poliloghie, pe ce planetă suntem? A sau B?

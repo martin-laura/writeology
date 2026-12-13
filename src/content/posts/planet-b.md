@@ -81,12 +81,12 @@ At the other extreme, there are situations in which people are so desperate to s
 
 I’d like to think we’re on Planet A.
 
+## A little experiment
+
+After all that waffle, which planet are we on? A or B?
+
 There’s one more thing that puzzles me.
 
 When we talk about human nature and how selfish, individualistic, opportunistic, aggressive and utterly lacking in empathy people are, who exactly do we mean?
 
 Because I’ve noticed that, by and large, discussions about the failings of the human race are conducted in the third person.
-
-## A little experiment
-
-After all that waffle, which planet are we on? A or B?
