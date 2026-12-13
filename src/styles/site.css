@@ -43,3 +43,13 @@
   .local-header-top .header-middle.social-media { display: none; }
   .local-header-top { grid-template-columns: minmax(0, 1fr) auto; }
 }
+
+.article-audio {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 32px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #ddd;
+}
+.article-audio audio { width: 100%; }
+.article-audio small { font-size: 14px; line-height: 1.5; }

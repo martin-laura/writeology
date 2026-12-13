@@ -14,7 +14,7 @@ const categories = getCategories(lang);
 const { title, description, author, published, category, image } = post.data;
 const articleUrl = new URL(localePath(lang, '/blog/' + post.id + '/'), siteOrigin).href;
 const imageUrl = new URL(image, siteOrigin).href;
-const { seoTitle, seoDescription } = post.entry.data;
+const { audio, seoTitle, seoDescription } = post.entry.data;
 ---
 <Site lang={lang} title={seoTitle ?? title} description={seoDescription ?? description}>
   <Fragment slot="head">
@@ -55,6 +55,15 @@ const { seoTitle, seoDescription } = post.entry.data;
         <div class="w-layout-grid grid-2-columns sidebar-content left">
           <Sidebar lang={lang} />
           <div class="rich-text w-richtext">
+            {audio && (
+              <div class="article-audio">
+                <strong id="audio-label">{lang === 'ro' ? 'Ascultă articolul' : 'Listen to this article'}</strong>
+                <audio controls preload="none" src={audio} aria-labelledby="audio-label">
+                  <a href={audio}>{lang === 'ro' ? 'Descarcă înregistrarea' : 'Download audio'}</a>
+                </audio>
+                <small>{lang === 'ro' ? 'Narațiune generată cu AI' : 'AI narration'} · <a href="https://elevenlabs.io/">ElevenLabs</a></small>
+              </div>
+            )}
             <Content />
             {post.related.length > 0 && (
               <aside>

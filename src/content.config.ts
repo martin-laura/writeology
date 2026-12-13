@@ -3,7 +3,8 @@ import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import categories from './categories.json';
 
-const seoFields = {
+const localisedFields = {
+  audio: z.string().startsWith('/audio/').optional(),
   seoTitle: z.string().trim().min(1).optional(),
   seoDescription: z.string().trim().min(1).optional(),
 };
@@ -11,7 +12,7 @@ const seoFields = {
 const posts = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/posts' }),
   schema: z.object({
-    ...seoFields,
+    ...localisedFields,
     related: z.array(z.string()).default([]),
     title: z.string(),
     description: z.string().optional(),
@@ -26,7 +27,7 @@ const posts = defineCollection({
 
 const postsRo = defineCollection({
   loader: glob({ pattern: '*.md', base: './src/content/posts-ro' }),
-  schema: z.object({ ...seoFields, title: z.string(), description: z.string() }),
+  schema: z.object({ ...localisedFields, title: z.string(), description: z.string() }),
 });
 
 export const collections = { posts, postsRo };
