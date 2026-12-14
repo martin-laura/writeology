@@ -9,3 +9,5 @@ dist/
 !.env.example
 
 /narrations/
+/scripts/
+/videos/
