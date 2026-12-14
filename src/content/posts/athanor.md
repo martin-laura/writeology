@@ -27,7 +27,7 @@ I remembered that I had a signed volume of Emil Brumaru’s poetry on my shelves
 
 ![A peach surrounded by curls of dew and peppercorns.](/cms/peach.png)
 
-If you’ve made it this far, here’s a little experiment anyone can try.
+🧪 **If you’ve made it this far, here’s a little experiment anyone can try.**
 
 1. Replace ‘no man looks for’ with ‘I don’t look for’.
 2. Read the sentence aloud. Does it still sound like philosophy, or does it sound like a personal preference? How much authority would he have had left if he’d spoken only for himself? It’s handy to be the *vox populi* when no one’s asked who you represent.
@@ -37,4 +37,4 @@ I’ll leave you with a line from Nichita Stănescu’s *Evocare*.
 
 > She was as beautiful as the shadow of a thought.
 
-It has a different ring to it, doesn’t it?
+💬 **It has a different ring to it, doesn’t it?**

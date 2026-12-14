@@ -13,10 +13,10 @@ Deunăzi am găsit *Încercarea labirintului* și *Yoga. Eseu asupra originilor 
 
 Greu… Cei câțiva neuroni au fugit când au văzut și s-au ascuns undeva într-un colț al cutiei craniene, să nu-i găsesc. I-am tras de mână să iasă, că va fi interesant. Ca să nu-i stresez prea tare și să dea de ortul popii, citesc, îmi notez ce nu știu și caut informații, fac ca un graf. Neuronii fug de ședințele de brainstorming, nici nu apuc bine să pronunț că îngheață de frică.
 
-Uneori îmi notez ceva și abia peste câteva ore mă întorc la carte.
+📚 **Uneori îmi notez ceva și abia peste câteva ore mă întorc la carte.**
 
 Pornind de la propoziția „În *Grădina deliciilor* a lui Hieronymus Bosch se văd ființe care locuiesc în fructe…”, am ajuns să cercetez pictura preț de vreo oră și jumătate și să caut despre Bosch.
 
 Fascinantă e ignoranța când ai revelații de acest tip… Voi vizita **Muzeul Național Prado din Madrid**, vreau să admir această pictură din 3 tablouri.
 
-**Și ce să vezi.** Aseară m-am uitat la serialul *VisionQuest*. În episodul 1 am văzut un TABLOU! În turnul în care Vision îl ținea pe Ultron în lumea lui mentală. Imediat neuronii mei s-au activat. „Știm, știm, ai văzut tabloul! Ne-ai stresat cu el acum câteva seri!” Și uite așa am dat din nou peste grădina și iadul lui Bosch, chiar când Ultron vorbea despre cum oamenii aspiră la mai mult și, în același timp, se complac în suferință și vinovăție.
+🎨 **Și ce să vezi.** Aseară m-am uitat la serialul *VisionQuest*. În episodul 1 am văzut un TABLOU! În turnul în care Vision îl ținea pe Ultron în lumea lui mentală. Imediat neuronii mei s-au activat. „Știm, știm, ai văzut tabloul! Ne-ai stresat cu el acum câteva seri!” Și uite așa am dat din nou peste grădina și iadul lui Bosch, chiar când Ultron vorbea despre cum oamenii aspiră la mai mult și, în același timp, se complac în suferință și vinovăție.

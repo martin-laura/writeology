@@ -69,7 +69,7 @@ Otherwise, I’ve clearly been wasting my time.
 
 From an early age, we’re encouraged to be curious, to explore, to discover the world, to ask questions. Then we’re expected to make up our minds, pick something and stick to it.
 
-Nobody told me when my right to explore expired.
+👉 **Nobody told me when my right to explore expired.**
 
 I remember admiring a collection of drawings and models of Leonardo da Vinci’s inventions at the museum in Milan.
 
@@ -81,7 +81,7 @@ A Renaissance man. A *homo universalis*.
 
 I wonder whether he, too, had someone hovering about who, on seeing him bent over a cadaver, thought to ask:
 
-‘So, Leonardo, how are you getting on with the painting?’
+🗣 **‘So, Leonardo, how are you getting on with the painting?’**
 
 It seems that the difference between a scatterbrain and a Renaissance man is, to a large extent, posterity.
 

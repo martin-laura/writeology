@@ -17,7 +17,7 @@ On Planet A, people help one another, see to it that the injured, the elderly an
 
 On Planet B, it’s every man for himself. People push, shove and trample one another underfoot. Chaos ensues and people who could have been saved die.
 
-**Which planet do you think we’re on at the moment? A or B?**
+🌍 **Which planet do you think we’re on at the moment? A or B?**
 
 Don’t answer just yet!
 
@@ -83,7 +83,7 @@ I’d like to think we’re on Planet A.
 
 ## A little experiment
 
-After all that waffle, which planet are we on? A or B?
+👉 **After all that waffle, which planet are we on? A or B?**
 
 There’s one more thing that puzzles me.
 

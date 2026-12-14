@@ -12,7 +12,7 @@ Pe planeta A, oamenii se ajută reciproc, acordă prioritate salvării rănițil
 
 Pe planeta B, fiecare încearcă să se salveze singur. Oamenii se împing, se îmbulzesc, se calcă în picioare, se creează haos și mor oameni care ar fi putut fi salvați.
 
-**Pe ce planetă credeți că ne aflăm în acest moment? A sau B?**
+🌍 **Pe ce planetă credeți că ne aflăm în acest moment? A sau B?**
 
 Nu răspundeți încă!
 
@@ -78,7 +78,7 @@ Aș vrea să cred că suntem pe planeta A.
 
 ## Un mic experiment
 
-După toată această poliloghie, pe ce planetă suntem? A sau B?
+👉 **După toată această poliloghie, pe ce planetă suntem? A sau B?**
 
 Și mai am o nedumerire.
 

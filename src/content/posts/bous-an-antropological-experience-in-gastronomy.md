@@ -30,11 +30,11 @@ I admired the way he’d got from my steak to Goya in under a minute. That takes
 
 By then, any appetite I’d had for seeing him again had evaporated. Fortunately, my appetite for steak was intact, so I savoured every bite and tried to untangle in my head the alchemy that had given it that browned crust. When I put my fork down, he had just one more thing to add, though, if I’d counted correctly, he’d already had one.
 
-If the conversation had been half as delicious, I might have stayed for pudding.
+🍽 **If the conversation had been half as delicious, I might have stayed for pudding.**
 
 <figure><div><img src="/cms/678eb374717aed6369bd202e_678eb31df015d80e8045d6cc_y.webp" alt="" loading="lazy"></div></figure>
 
-**P.S. An exercise**
+👉 **P.S. An exercise**
 
 1. Tell a group of people that the Maillard reaction gives a steak its browned crust.
 2. Wait three seconds.

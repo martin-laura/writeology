@@ -21,11 +21,11 @@ I-am admirat felul în care trecuse de la friptura mea la Goya în mai puțin de
 
 Pofta de a-l revedea mi se evaporase între timp. Din fericire, pofta de friptură îmi rămăsese intactă, așa că am savurat fiecare îmbucătură și am încercat să desfac în gând alchimia care-i dăduse crusta aceea rumenă. Când am lăsat furculița jos, el mai avea un singur lucru de adăugat, deși, dacă numărasem bine, îl mai avusese o dată.
 
-Dacă și schimbul de idei ar fi fost la fel de delicios, poate că aș fi rămas la desert.
+🍽 **Dacă și schimbul de idei ar fi fost la fel de delicios, poate că aș fi rămas la desert.**
 
 <figure><div><img src="/cms/678eb374717aed6369bd202e_678eb31df015d80e8045d6cc_y.webp" alt="" loading="lazy"></div></figure>
 
-**P.S. Exercițiu**
+👉 **P.S. Exercițiu**
 
 1. Spune într-un grup că reacția Maillard dă fripturii crusta rumenă.
 2. Așteaptă trei secunde.

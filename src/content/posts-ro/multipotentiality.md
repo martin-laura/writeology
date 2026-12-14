@@ -64,7 +64,7 @@ Altfel, clar, mi-am pierdut timpul.
 
 Încă din copilărie suntem încurajați să fim curioși, să explorăm, să descoperim lumea, să punem întrebări. Și apoi trebuie să ne hotărâm, să alegem și să perseverăm.
 
-N-am fost anunțată când mi-a expirat dreptul la explorare.
+👉 **N-am fost anunțată când mi-a expirat dreptul la explorare.**
 
 Îmi amintesc că la muzeul din Milano am admirat o serie de desene și machete ale invențiilor lui Leonardo da Vinci.
 
@@ -76,7 +76,7 @@ Un spirit renascentist. Un *homo universalis*.
 
 Mă întreb dacă a avut și el pe cineva prin preajmă care, văzându-l aplecat asupra unui cadavru, să-l întrebe:
 
-— Leonardo, dar cu pictura ce-ai mai făcut?
+🗣 **— Leonardo, dar cu pictura ce-ai mai făcut?**
 
 Se pare că diferența dintre un om împrăștiat și un spirit renascentist e, în mare măsură, posteritatea.
 

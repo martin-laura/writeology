@@ -19,7 +19,7 @@ De-a lungul istoriei, femeile au învățat, când subtil, când pe șleau, că 
 
 ### De ce internalizează femeile misoginia?
 
-Simplu. **Sistemul e construit să meargă singur.** Când auzi aceleași mesaje la nesfârșit — *fii feminină, dar nu prea feminină, fii independentă, dar nu prea independentă* — ajungi să le iei de bune. E un mecanism discret de supraviețuire într-o societate care răsplătește conformarea și pedepsește răzvrătirea.
+👉 Simplu. **Sistemul e construit să meargă singur.** Când auzi aceleași mesaje la nesfârșit — *fii feminină, dar nu prea feminină, fii independentă, dar nu prea independentă* — ajungi să le iei de bune. E un mecanism discret de supraviețuire într-o societate care răsplătește conformarea și pedepsește răzvrătirea.
 
 Femeile care perpetuează misoginia internalizată o fac adesea din cauza unei **condiționări sociale profunde**. Adevărul trist e că, uneori, tocmai acest comportament le aduce validare și acceptare socială.
 
@@ -38,4 +38,4 @@ Misoginia internalizată nu e o condamnare pe viață. E dovada că societatea f
 
 Așa că data viitoare când cineva zice *„Femeile sunt prea emotive ca să ocupe funcții de conducere”*, poate e momentul să ridici o sprânceană și să-i răspunzi:
 
-**„Ești sigur că nu-ți tremură puțin vocea când spui asta?”**
+🗣 **„Ești sigur că nu-ți tremură puțin vocea când spui asta?”**

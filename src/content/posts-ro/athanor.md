@@ -19,7 +19,7 @@ Mi-am amintit că am în bibliotecă o carte de versuri de Emil Brumaru, cu auto
 
 ![O piersică înconjurată de flăcări de rouă și boabe de piper.](/cms/peach.png)
 
-Dacă ai ajuns până aici, îți propun un mic experiment, indiferent de gen.
+🧪 **Dacă ai ajuns până aici, îți propun un mic experiment, indiferent de gen.**
 
 1. Înlocuiește „niciun bărbat nu caută” cu „eu nu caut”.
 2. Citește fraza cu voce tare. Mai sună a filosofie sau a preferință personală? Câtă autoritate i-ar mai fi rămas dacă ar fi vorbit doar în numele lui? E comod să te dai drept *vox populi* când nu te-a întrebat nimeni pe cine reprezinți.
@@ -29,4 +29,4 @@ Eu închei cu Nichita Stănescu, din *Evocare*.
 
 > Ea era frumoasă ca umbra unui gând.
 
-E altă vibrație, nu?
+💬 **E altă vibrație, nu?**
