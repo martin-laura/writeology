@@ -115,3 +115,8 @@ There are no `test`, `lint`, or `format` scripts.
 - `listPosts('ro')` throws if any English post lacks a Romanian counterpart, so one missing translation breaks all Romanian dynamic routes.
 - `HomeContent.astro` reverses the featured posts list, so the hero is the oldest featured post rather than the newest.
 - `dist/` may be stale; rebuild before inspecting generated routes.
+
+## Media publication
+
+- Before publishing media from this project to any platform, remove optional embedded metadata from the final upload copies of images, covers, video and audio. Preserve originals, playback information and visual quality.
+- Inspect the final files after export with ExifTool or a format-specific checker. Verify the published result. Platform disclosure settings are separate from file metadata.
